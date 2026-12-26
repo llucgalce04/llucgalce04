@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="llucgalce — Ciberseguridad, Linux y Self-hosting, iOS y herramientas propias" width="100%">
+  <img src="assets/header.svg" alt="llucgalce — Seguridad ofensiva, Ingeniería inversa, Análisis de malware" width="100%">
 </p>
 
 Estudiante de Ingeniería en Ciberseguridad (ENTI), centrado en seguridad ofensiva, ingeniería inversa y análisis de malware. Trabajo sobre todo en Linux y me gusta entender las cosas por dentro: desmontar un binario, ver cómo se comporta en un entorno controlado y, cuando me falta una herramienta, construirla yo mismo.
