@@ -13,6 +13,10 @@ Estudiante de Ingeniería en Ciberseguridad (ENTI), centrado en seguridad ofensi
 - Seguridad de redes y firewalls
 - Desarrollo de herramientas y automatización de seguridad
 
+### Certificaciones
+
+- **eJPTv2** — eLearnSecurity Junior Penetration Tester (INE)
+
 ### Proyectos
 
 - **[PC Drop](https://github.com/llucgalce04/pcdrop)** — mi "AirDrop" entre iPhone y Windows: app de iOS + extensión de compartir en Swift y un receptor en Node.js, con emparejamiento estilo Bluetooth (el PC enseña un código y tú aceptas). Sin nada del PC metido en la app.
