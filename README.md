@@ -15,7 +15,7 @@ Estudiante de Ingeniería en Ciberseguridad (ENTI), centrado en seguridad ofensi
 
 ### Certificaciones
 
-- **eJPTv2** — eLearnSecurity Junior Penetration Tester (INE)
+- **eJPTv2** — eLearnSecurity Junior Penetration Tester (INE) · [verificar certificado](https://certs.ine.com/8150c6f2-1b9b-4030-8df2-6e093d311b0e#acc.KzVEasoM)
 
 ### Proyectos
 
