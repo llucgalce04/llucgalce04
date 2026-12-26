@@ -34,6 +34,7 @@ Estudiante de Ingeniería en Ciberseguridad (ENTI), centrado en seguridad ofensi
 ### Contacto
 
 - Correo → [llucgalce@gmail.com](mailto:llucgalce@gmail.com)
+- LinkedIn → [Lluc Galceran Jódar](https://www.linkedin.com/in/lluc-galceran-j%C3%B3dar-038645254/)
 - GitHub → [@llucgalce04](https://github.com/llucgalce04)
 
 <p align="center">
