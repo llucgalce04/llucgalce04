@@ -31,6 +31,15 @@ Estudiante de Ingeniería en Ciberseguridad (ENTI) y cacharreador compulsivo. Me
 - GitHub → [@llucgalce04](https://github.com/llucgalce04)
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=llucgalce04&show_icons=true&hide_border=true&bg_color=0a0e14&title_color=22d3ee&icon_color=34d399&text_color=9fb0bf" height="165" alt="Estadísticas de GitHub de llucgalce04">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=llucgalce04&layout=compact&hide_border=true&bg_color=0a0e14&title_color=22d3ee&text_color=9fb0bf" height="165" alt="Lenguajes más usados">
+  <img src="https://img.shields.io/badge/Linux-0a0e14?style=for-the-badge&logo=linux&logoColor=34d399" alt="Linux">
+  <img src="https://img.shields.io/badge/Swift-0a0e14?style=for-the-badge&logo=swift&logoColor=FA7343" alt="Swift">
+  <img src="https://img.shields.io/badge/Python-0a0e14?style=for-the-badge&logo=python&logoColor=22d3ee" alt="Python">
+  <img src="https://img.shields.io/badge/Node.js-0a0e14?style=for-the-badge&logo=nodedotjs&logoColor=34d399" alt="Node.js">
+  <img src="https://img.shields.io/badge/C%23-0a0e14?style=for-the-badge&logo=csharp&logoColor=22d3ee" alt="C#">
+  <br>
+  <img src="https://img.shields.io/badge/Bash-0a0e14?style=for-the-badge&logo=gnubash&logoColor=34d399" alt="Bash">
+  <img src="https://img.shields.io/badge/Docker-0a0e14?style=for-the-badge&logo=docker&logoColor=22d3ee" alt="Docker">
+  <img src="https://img.shields.io/badge/nginx-0a0e14?style=for-the-badge&logo=nginx&logoColor=34d399" alt="nginx">
+  <img src="https://img.shields.io/badge/Git-0a0e14?style=for-the-badge&logo=git&logoColor=22d3ee" alt="Git">
+  <img src="https://img.shields.io/badge/Ghidra-0a0e14?style=for-the-badge&logo=ghidra&logoColor=34d399" alt="Ghidra">
 </p>
