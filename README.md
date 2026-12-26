@@ -2,15 +2,16 @@
   <img src="assets/banner.svg" alt="llucgalce — Ciberseguridad, Linux y Self-hosting, iOS y herramientas propias" width="100%">
 </p>
 
-Estudiante de Ingeniería en Ciberseguridad (ENTI) y cacharreador compulsivo. Me muevo entre Linux, el self-hosting y el desarrollo de mis propias herramientas: si algo me falta, me lo monto. Tengo un homelab donde corre buena parte de lo que uso a diario, trasteo con ingeniería inversa y me gusta entender las cosas por dentro antes que fiarme de una caja negra.
+Estudiante de Ingeniería en Ciberseguridad (ENTI), centrado en seguridad ofensiva, ingeniería inversa y análisis de malware. Trabajo sobre todo en Linux y me gusta entender las cosas por dentro: desmontar un binario, ver cómo se comporta en un entorno controlado y, cuando me falta una herramienta, construirla yo mismo.
 
-### En qué ando
+### Áreas
 
-- Ciberseguridad y pentesting (3.º de grado en ENTI)
-- Linux, Bash y scripting de sistemas
-- Apps para iOS en Swift, cuando necesito algo que no existe
+- Seguridad ofensiva y pentesting (3.º de grado en ENTI)
 - Ingeniería inversa y análisis de binarios
-- Self-hosting y automatización de mi propio homelab
+- Análisis de malware en laboratorio aislado
+- Hardening y seguridad de sistemas Linux y Windows
+- Seguridad de redes y firewalls
+- Desarrollo de herramientas y automatización de seguridad
 
 ### Proyectos
 
@@ -20,10 +21,11 @@ Estudiante de Ingeniería en Ciberseguridad (ENTI) y cacharreador compulsivo. Me
 
 ### Stack
 
-- **Seguridad** — Pentesting, ingeniería inversa, Ghidra, análisis de binarios, OWASP Top 10
-- **Sistemas e infra** — Linux, Docker, nginx, self-hosting, automatización
-- **Desarrollo** — Swift, Python, Node.js, C#, Kotlin, Bash, PowerShell
-- **Herramientas** — Git, GitHub Actions, SQLite, llama.cpp (LLMs en local)
+- **Ofensiva** — Pentesting, Nmap, Burp Suite, Metasploit, OWASP Top 10, Kali Linux
+- **Ingeniería inversa** — Ghidra, rizin, Frida, análisis de binarios y de malware
+- **Sistemas y redes** — Linux, hardening, Docker, nginx, firewalls, self-hosting
+- **Desarrollo** — Python, Bash, Swift, Node.js, C#, PowerShell
+- **Otros** — Git, GitHub Actions, Wireshark, SQLite, LLMs en local (llama.cpp)
 
 ### Contacto
 
